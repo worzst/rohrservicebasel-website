@@ -3,11 +3,9 @@ import { PHONE, PHONE_HREF } from '../config';
 ---
 <nav class="nav">
   <div class="wrap nav-inner">
-    <a href="#top" class="nav-logo">
-      <img src="/logo-mark.svg" width="40" height="40" alt="" aria-hidden="true" class="nav-logo-mark" />
-      <div class="nav-logo-text">
-        <strong>Rohrservice Basel</strong>
-        <span>Ablaufprofi Fellmann</span>
+    <a href="#top" class="nav-logo" aria-label="Ablaufprofi Fellmann – Zur Startseite">
+      <div class="nav-logo-brand">
+        <img src="/ablaufprofi-logo.webp" alt="Ablaufprofi Fellmann · Entstopfungs-Service" />
       </div>
     </a>
 
@@ -50,32 +48,21 @@ import { PHONE, PHONE_HREF } from '../config';
     gap: 20px;
   }
 
-  .nav-logo {
-    display: flex;
+  .nav-logo { flex-shrink: 0; }
+
+  .nav-logo-brand {
+    background: #fff;
+    border-radius: 5px;
+    padding: 7px 12px;
+    display: inline-flex;
     align-items: center;
-    gap: 11px;
-    flex-shrink: 0;
+    line-height: 0;
   }
-
-  .nav-logo-mark {
-    width: 40px;
-    height: 40px;
-    border-radius: 8px;
-    flex-shrink: 0;
+  .nav-logo-brand img {
+    /* Logo is 500×95 px — cap width so it stays compact in the nav */
+    width: 128px;
+    height: auto;
     display: block;
-  }
-
-  .nav-logo-text strong {
-    display: block;
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.1;
-    color: #fff;
-  }
-  .nav-logo-text span {
-    font-size: 11.5px;
-    color: rgba(255,255,255,0.6);
-    letter-spacing: 0.04em;
   }
 
   .nav-links {

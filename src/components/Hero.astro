@@ -28,12 +28,11 @@ import { PHONE, PHONE_HREF } from '../config';
       </div>
 
       <div class="hero-image-side">
-        <div class="hero-ph" aria-hidden="true">
-          <div>
-            <strong>Foto: Thomas Fellmann</strong>
-            in Arbeitskleidung,<br/>am Einsatzfahrzeug
-          </div>
-        </div>
+        <img
+          src="/ablaufprofi/Ablauf-Profi-Fellmann.webp"
+          alt="Thomas Fellmann, Inhaber Ablaufprofi Fellmann"
+          class="hero-photo"
+        />
         <div class="hero-badge-float">
           <span class="stars">★★★★★</span>
           <div>
@@ -68,7 +67,7 @@ import { PHONE, PHONE_HREF } from '../config';
     display: grid;
     grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
     gap: clamp(32px, 5vw, 72px);
-    align-items: center;
+    align-items: flex-end;
   }
 
   .hero h1 { color: #fff; margin-bottom: 18px; }
@@ -132,33 +131,28 @@ import { PHONE, PHONE_HREF } from '../config';
     gap: 12px;
   }
 
-  /* Image side */
-  .hero-image-side { position: relative; }
-
-  .hero-ph {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    background: rgba(255,255,255,0.07);
-    border: 1px dashed rgba(255,255,255,0.2);
-    border-radius: var(--radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: rgba(255,255,255,0.5);
-    font-size: 13.5px;
-    line-height: 1.5;
-    padding: 20px;
+  /* Photo */
+  .hero-image-side {
+    position: relative;
+    /* Extra bottom padding so the floating badge doesn't clip */
+    padding-bottom: 24px;
   }
-  .hero-ph strong {
+
+  .hero-photo {
+    width: 100%;
     display: block;
-    color: rgba(255,255,255,0.75);
-    margin-bottom: 4px;
+    /* mix-blend-mode: multiply makes the white background transparent
+       against the navy gradient — Thomas and pipes stay solid */
+    mix-blend-mode: multiply;
+    object-fit: contain;
+    object-position: center bottom;
+    /* Generous max-height so the image doesn't dwarf the content column */
+    max-height: clamp(340px, 55vw, 560px);
   }
 
   .hero-badge-float {
     position: absolute;
-    bottom: -16px;
+    bottom: 0;
     left: 50%;
     transform: translateX(-50%);
     background: #fff;

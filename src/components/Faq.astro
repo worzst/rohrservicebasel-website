@@ -4,13 +4,11 @@
 <section class="section section-alt" id="ueber">
   <div class="wrap">
     <div class="about-grid">
-      <div class="about-ph" aria-hidden="true">
-        <div>
-          <strong>Foto: Thomas Fellmann</strong>
-          Inhaber, in Arbeitskleidung,<br/>
-          freundlich &amp; sympathisch
-        </div>
-      </div>
+      <img
+        src="/ablaufprofi/Ablauf-Profi-Fellmann-2.webp"
+        alt="Thomas Fellmann, Inhaber Ablaufprofi Fellmann"
+        class="about-photo"
+      />
 
       <div class="about-text">
         <span class="eyebrow">Über mich</span>
@@ -45,21 +43,15 @@
     align-items: center;
   }
 
-  .about-ph {
-    aspect-ratio: 3 / 4;
-    background: var(--bg3);
-    border: 2px dashed var(--border);
-    border-radius: var(--radius);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    color: var(--text3);
-    font-size: 13.5px;
-    padding: 20px;
-    line-height: 1.6;
+  .about-photo {
+    width: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: center bottom;
+    /* multiply removes the white background against --bg2 (#f4f6f9) */
+    mix-blend-mode: multiply;
+    max-height: clamp(380px, 50vw, 560px);
   }
-  .about-ph strong { display: block; color: var(--text2); margin-bottom: 4px; }
 
   .about-text h2 { margin-bottom: 20px; }
   .about-text p { font-size: 17px; color: var(--text2); margin-bottom: 16px; line-height: 1.65; }
@@ -108,6 +100,6 @@
 
   @media (max-width: 800px) {
     .about-grid { grid-template-columns: 1fr; }
-    .about-ph { aspect-ratio: 16 / 9; }
+    .about-photo { max-height: 320px; }
   }
 </style>
