@@ -1,0 +1,116 @@
+---
+// FAQ accordion — 6 questions, single-open
+---
+<section class="section section-alt" id="faq">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2 style="margin-bottom: 32px;">Häufige Fragen</h2>
+
+    <div class="faq-wrap">
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Welche Regionen decken Sie ab?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">Basel-Stadt, Basel-Land und das Fricktal (AG). Bei Randbereichen einfach kurz anrufen, ich sage Ihnen ehrlich, ob es klappt.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Wie schnell können Sie kommen?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">Im Basel und Umgebung typisch 30–60 Minuten. Wenn ich gerade auf einem Einsatz bin, sage ich Ihnen das direkt, keine leeren Versprechen.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Warum keine Fixpreise wie andere Anbieter?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">Weil ehrliche Fixpreise bei Rohrproblemen selten möglich sind. Was bei grossen Portalen als Fixpreis beworben wird, ist zu teuer wenn es ein kleiner Aufwand ist und hat am Ende oft viele Zuschläge, wenn es doch etwas mehr Arbeit ist. Ich rechne nach Aufwand ab, das ist fairer, oft günstiger und immer transparenter.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Was kostet eine Rohrreinigung ungefähr?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">Werktags tagsüber meist CHF 180-280 für Anfahrt und erste Arbeitsstunde. Den genauen Rahmen klären wir am Telefon - je nach dem, was Sie schildern, in zwei Minuten.</div>
+        </div>
+        <!--<div class="faq-item">
+          <button class="faq-q" type="button">
+            Was, wenn die Verstopfung nicht behoben werden kann?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">Dann zahlen Sie nur die vereinbarte Anfahrtspauschale. Kein Risiko für Sie — ich sage vorher, was ich versuchen kann und was nicht.</div>
+        </div>-->
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            Welche Zahlungsarten akzeptieren Sie?
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a">TWINT, Banküberweisung oder Bar, wie es für Sie passt. Sie bekommen immer eine ordentliche Rechnung mit allen Positionen.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .faq-wrap { max-width: 760px; }
+
+  .faq-list { display: flex; flex-direction: column; gap: 8px; }
+
+  .faq-item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .faq-q {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-family: inherit;
+    font-size: 16.5px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    transition: background 0.1s;
+  }
+  .faq-q:hover { background: var(--bg2); }
+
+  .faq-arrow {
+    font-size: 18px;
+    transition: transform 0.2s;
+    flex-shrink: 0;
+  }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+
+  .faq-a {
+    display: none;
+    padding: 16px 20px 18px;
+    font-size: 15.5px;
+    color: var(--text2);
+    line-height: 1.6;
+    border-top: 1px solid var(--border);
+  }
+  .faq-item.open .faq-a { display: block; }
+</style>
+
+<script>
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item')!;
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>

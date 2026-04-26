@@ -1,0 +1,47 @@
+---
+import { PHONE, PHONE_HREF } from '../config';
+---
+<div class="sticky-bar" role="complementary" aria-label="Direkt anrufen">
+  <div class="sticky-bar-text">
+    <small>24h Notdienst Basel</small>
+    <strong>Thomas persönlich</strong>
+  </div>
+  <a href={PHONE_HREF} class="btn btn-primary sticky-btn">
+    📞 Anrufen
+  </a>
+</div>
+
+<style>
+  .sticky-bar {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 90;
+    background: var(--navy-d);
+    color: #fff;
+    padding: 12px 16px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 2px solid var(--accent);
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.2);
+  }
+
+  .sticky-bar-text { line-height: 1.2; }
+  .sticky-bar-text small {
+    display: block;
+    font-size: 11px;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .sticky-bar-text strong { display: block; font-size: 15px; }
+
+  .sticky-btn { padding: 12px 18px; font-size: 14.5px; flex-shrink: 0; }
+
+  @media (max-width: 800px) {
+    .sticky-bar { display: flex; }
+  }
+</style>

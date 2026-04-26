@@ -1,0 +1,119 @@
+---
+// Preise — pricing table
+---
+<section class="section" id="preise">
+  <div class="wrap">
+    <span class="eyebrow">Preise</span>
+    <h2 style="margin-bottom: 12px;">Faire Abrechnung nach Aufwand</h2>
+    <p class="preise-sub">
+      Keine versteckten Pauschalpreise. Wir rechnen nach Zeit und effektivem Material ab — die Spanne unten ist typisch, den genauen Rahmen klären wir am Telefon.
+    </p>
+
+    <table class="preise-table">
+      <thead>
+        <tr>
+          <th>Wann</th>
+          <th>Was ist inbegriffen</th>
+          <th>Typische Spanne</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <strong>Werktag tagsüber</strong><br/>
+            <span class="row-sub">Mo–Fr · 07–18 Uhr</span>
+          </td>
+          <td>Anfahrt + erste Arbeitsstunde</td>
+          <td class="price">CHF 180–280</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Abend &amp; Samstag</strong><br/>
+            <span class="row-sub">Moderater Zuschlag</span>
+          </td>
+          <td>Anfahrt + Einsatz</td>
+          <td class="price">CHF 240–360</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Nacht &amp; Sonntag</strong><br/>
+            <span class="row-sub">24h Notdienst</span>
+          </td>
+          <td>Anfahrt + Notdiensteinsatz</td>
+          <td class="price">CHF 320–480</td>
+        </tr>
+        <tr>
+          <td><strong>Material &amp; Verbrauch</strong></td>
+          <td>Detailliert auf Rechnung aufgeführt</td>
+          <td class="price price-muted">nach Aufwand</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="preise-note">
+      <strong>Wenn wir das Problem nicht lösen können,</strong> zahlen Sie nur die vereinbarte Anfahrtspauschale — kein Risiko für Sie.
+    </div>
+  </div>
+</section>
+
+<style>
+  .preise-sub {
+    color: var(--text3);
+    font-size: 17px;
+    max-width: 62ch;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+
+  .preise-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+    font-size: 16px;
+  }
+
+  .preise-table thead { background: var(--navy); color: #fff; }
+  .preise-table th {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+
+  .preise-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .preise-table tr:last-child td { border-bottom: 0; }
+  .preise-table tr:nth-child(even) td { background: var(--bg2); }
+
+  .row-sub { font-size: 13.5px; color: var(--text3); }
+
+  .price {
+    font-weight: 700;
+    color: var(--navy);
+    white-space: nowrap;
+    font-size: 17px;
+  }
+  .price-muted { color: var(--text3); font-size: 15px; }
+
+  .preise-note {
+    margin-top: 16px;
+    padding: 14px 18px;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 15px;
+    color: var(--text2);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .preise-note::before { content: "ℹ️"; flex-shrink: 0; }
+</style>

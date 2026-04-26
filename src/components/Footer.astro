@@ -1,0 +1,95 @@
+---
+import { PHONE, PHONE_HREF, EMAIL } from '../config';
+---
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Rohrservice Basel</h4>
+        <p>Ablaufprofi Fellmann<br/>Einzelfirma seit 2012<br/>BS / BL / AG</p>
+      </div>
+      <div>
+        <h4>Kontakt</h4>
+        <p>
+          <a href={PHONE_HREF}>{PHONE}</a><br/>
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        </p>
+      </div>
+      <div>
+        <h4>Standorte</h4>
+        <p>
+          Kieshübelweg 1<br/>
+          CH-4130 Rheinfelden<br/>
+          <br/>
+          Farnsburgerstrasse 8<br/>
+          CH-4132 Muttenz
+        </p>
+      </div>
+      <div>
+        <h4>Öffnungszeiten</h4>
+        <p>
+          Mo–Fr · 07:00–18:00<br/>
+          Sa · 08:00–17:00<br/>
+          <span class="footer-notdienst">24h Notdienst</span>
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Rohrservice Basel · Inh. Thomas Fellmann</span>
+      <div class="footer-legal">
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    background: var(--navy-d);
+    color: rgba(255,255,255,0.75);
+    padding: 48px 0 28px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 32px;
+    margin-bottom: 36px;
+  }
+
+  footer h4 {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  footer p, footer a {
+    font-size: 14.5px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.7);
+  }
+  footer a:hover { color: #fff; }
+
+  .footer-notdienst { color: var(--accent); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+  }
+
+  .footer-legal { display: flex; gap: 20px; }
+  .footer-legal a { color: rgba(255,255,255,0.45); font-size: 13px; }
+  .footer-legal a:hover { color: rgba(255,255,255,0.8); }
+</style>

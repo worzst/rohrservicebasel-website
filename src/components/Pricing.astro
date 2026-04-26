@@ -1,0 +1,86 @@
+---
+// Why Us — 4 USP cards
+---
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow">Warum Rohrservice Basel</span>
+    <h2 class="usp-heading">Keine Callcenter. Keine Fixpreis-Tricks.</h2>
+    <p class="usp-sub">
+      Wenn Sie anrufen, spricht Thomas persönlich mit Ihnen. Wenn das Fahrzeug vor der Tür steht, kommt derselbe Mann heraus, der die Rechnung stellt.
+    </p>
+
+    <div class="usp-grid">
+      <div class="usp-card">
+        <div class="usp-icon" aria-hidden="true">🤝</div>
+        <div>
+          <h3>Direkt mit dem Chef</h3>
+          <p>Kein Callcenter, kein Vermittler. Vom ersten Anruf bis zur Rechnung derselbe Ansprechpartner.</p>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon" aria-hidden="true">💬</div>
+        <div>
+          <h3>Preisspanne vorab</h3>
+          <p>Bevor wir anfangen, kennen Sie den Rahmen. Mehrkosten nur nach Rücksprache und keine bösen Überraschungen.</p>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon" aria-hidden="true">🧹</div>
+        <div>
+          <h3>Sauber hinterlassen</h3>
+          <p>Wohnung, Treppenhaus und Arbeitsplatz werden so hinterlassen, wie wir sie vorgefunden haben.</p>
+        </div>
+      </div>
+      <div class="usp-card">
+        <div class="usp-icon" aria-hidden="true">⏱️</div>
+        <div>
+          <h3>Schnell vor Ort</h3>
+          <p>In Basel-Stadt typisch 30–60 Minuten. Kein Vertrösten auf morgen beim echten Notfall.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .usp-heading { margin-bottom: 8px; }
+  .usp-sub {
+    color: var(--text3);
+    font-size: 17px;
+    max-width: 62ch;
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+
+  .usp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 20px;
+  }
+
+  .usp-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    box-shadow: var(--shadow);
+  }
+
+  .usp-icon {
+    width: 44px;
+    height: 44px;
+    background: var(--bg3);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 22px;
+  }
+
+  .usp-card h3 { font-size: 17px; margin-bottom: 5px; color: var(--navy); }
+  .usp-card p  { font-size: 15px; color: var(--text3); line-height: 1.5; }
+</style>

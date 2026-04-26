@@ -1,0 +1,89 @@
+---
+const phone = '+41 61 555 12 34';
+---
+<section class="section section-no-rule final-cta">
+  <div class="shell final-inner">
+    <div class="kicker final-kicker">
+      <span class="cta-dot"></span>
+      24h erreichbar
+    </div>
+    <h2 class="h-display final-headline">Ein Anruf reicht.</h2>
+    <a href={`tel:${phone.replace(/\s/g,'')}`} class="final-phone">{phone}</a>
+    <div class="final-buttons">
+      <a href={`tel:${phone.replace(/\s/g,'')}`} class="btn btn-primary btn-lg">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3.5 2.5h2.2l1.1 3-1.5 1c.8 1.7 2 2.9 3.7 3.7l1-1.5 3 1.1v2.2c0 .6-.4 1-1 1A10 10 0 0 1 2.5 3.5c0-.6.4-1 1-1Z"
+            stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" fill="none"/>
+        </svg>
+        Jetzt anrufen
+      </a>
+      <a href="#rueckruf" class="btn btn-lg ghost-on-dark">Rückruf anfordern</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .final-cta {
+    background: var(--ink);
+    color: var(--bg);
+    border-top: 0;
+  }
+
+  .final-inner {
+    text-align: center;
+  }
+
+  .final-kicker {
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+    letter-spacing: 0.06em;
+  }
+  .cta-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+  }
+
+  .final-headline {
+    color: var(--bg);
+    margin-top: 24px;
+    margin-bottom: 32px;
+    max-width: 15ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .final-phone {
+    display: inline-block;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(36px, 5vw, 64px);
+    letter-spacing: -0.025em;
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+    text-decoration-color: rgba(255,184,0,0.4);
+    margin-bottom: 36px;
+  }
+
+  .final-buttons {
+    margin-top: 36px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .ghost-on-dark {
+    background: transparent;
+    color: var(--bg);
+    border: 1px solid rgba(250,249,246,0.25);
+  }
+  .ghost-on-dark:hover { background: rgba(255,255,255,0.06); }
+</style>

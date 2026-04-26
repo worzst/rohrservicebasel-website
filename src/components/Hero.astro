@@ -1,0 +1,184 @@
+---
+import { PHONE, PHONE_HREF } from '../config';
+---
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Heute verfügbar · 24h Notdienst
+        </div>
+
+        <h1>Rohrreinigung &amp; Kanalservice in Basel und Umgebung</h1>
+
+        <p class="hero-sub">
+          Direkt mit dem Chef: Faire Abrechnung nach Aufwand, keine Fixpreis-Tricks. Seit über 16 Jahren in der Region Basel, Basel-Land und Fricktal.
+        </p>
+
+        <div class="hero-phone-block">
+          <div class="hero-phone-label">Direkt anrufen</div>
+          <a href={PHONE_HREF} class="hero-phone-number">{PHONE}</a>
+        </div>
+
+        <div class="hero-actions">
+          <a href={PHONE_HREF} class="btn btn-primary btn-lg">Jetzt anrufen</a>
+          <a href="#kontakt" class="btn btn-outline-white">Rückruf anfordern</a>
+        </div>
+      </div>
+
+      <div class="hero-image-side">
+        <div class="hero-ph" aria-hidden="true">
+          <div>
+            <strong>Foto: Thomas Fellmann</strong>
+            in Arbeitskleidung,<br/>am Einsatzfahrzeug
+          </div>
+        </div>
+        <div class="hero-badge-float">
+          <span class="stars">★★★★★</span>
+          <div>
+            <strong>5,0 Google</strong>
+            <span>15 Bewertungen</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, var(--navy-d) 0%, var(--navy) 55%, #2a4a7a 100%);
+    color: #fff;
+    padding: clamp(48px, 8vw, 96px) 0;
+    overflow: hidden;
+    position: relative;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    right: -80px; top: -80px;
+    width: 520px; height: 520px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.03);
+    pointer-events: none;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(32px, 5vw, 72px);
+    align-items: center;
+  }
+
+  .hero h1 { color: #fff; margin-bottom: 18px; }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 22px;
+    color: rgba(255,255,255,0.9);
+  }
+  .dot {
+    width: 7px; height: 7px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px rgba(74,222,128,0.25);
+    flex-shrink: 0;
+  }
+
+  .hero-sub {
+    font-size: clamp(16px, 1.4vw, 18px);
+    color: rgba(255,255,255,0.82);
+    line-height: 1.6;
+    max-width: 52ch;
+    margin-bottom: 32px;
+  }
+
+  .hero-phone-block {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin-bottom: 28px;
+  }
+  .hero-phone-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  .hero-phone-number {
+    font-size: clamp(28px, 3.8vw, 44px);
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.02em;
+    display: block;
+    line-height: 1.1;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Image side */
+  .hero-image-side { position: relative; }
+
+  .hero-ph {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background: rgba(255,255,255,0.07);
+    border: 1px dashed rgba(255,255,255,0.2);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgba(255,255,255,0.5);
+    font-size: 13.5px;
+    line-height: 1.5;
+    padding: 20px;
+  }
+  .hero-ph strong {
+    display: block;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 4px;
+  }
+
+  .hero-badge-float {
+    position: absolute;
+    bottom: -16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    color: var(--navy);
+    border-radius: var(--radius);
+    padding: 12px 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .hero-badge-float .stars { color: var(--accent); font-size: 16px; }
+  .hero-badge-float strong { display: block; font-size: 13px; }
+  .hero-badge-float span { font-size: 11.5px; color: #666; font-weight: 400; }
+
+  @media (max-width: 800px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-image-side { display: none; }
+  }
+</style>

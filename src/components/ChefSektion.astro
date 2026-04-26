@@ -1,0 +1,149 @@
+---
+// Chef section — dark contrast block with Thomas Fellmann
+---
+<section id="chef" class="section section-no-rule chef-section">
+  <div class="shell">
+    <div class="section-meta chef-meta"><span>06</span><span>Direkt mit dem Chef</span></div>
+
+    <div class="chef-grid">
+      <div class="placeholder chef-photo" aria-hidden="true">
+        <div class="ph-label chef-ph-label">
+          Foto: Thomas Fellmann<br/>
+          <span style="opacity:0.6">in Arbeitskleidung, sympathisch</span>
+        </div>
+      </div>
+
+      <div class="chef-content">
+        <h2 class="h-1 chef-headline">
+          Sie sprechen mit <span class="chef-name">Thomas.</span><br/>Und mit niemand anderem.
+        </h2>
+        <p class="lede chef-lede">
+          Bei uns landen Sie nicht im Callcenter. Sie sprechen vom ersten Klingeln bis zur Rechnung mit demselben Mann — und der steht auch an Ihrer Tür, wenn der Transporter kommt.
+        </p>
+
+        <ul class="chef-list">
+          <li class="chef-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex-shrink:0;margin-top:4px">
+              <path d="M3 8.5l3 3 7-7.5" stroke="#FFB800" stroke-width="1.8" fill="none" stroke-linecap="square"/>
+            </svg>
+            <div>
+              <div class="chef-item-title">Zeit fürs Zuhören</div>
+              <div class="body chef-item-body">Wir sprechen ruhig durch, was passiert ist. Auch wenn Deutsch nicht Ihre Muttersprache ist.</div>
+            </div>
+          </li>
+          <li class="chef-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex-shrink:0;margin-top:4px">
+              <path d="M3 8.5l3 3 7-7.5" stroke="#FFB800" stroke-width="1.8" fill="none" stroke-linecap="square"/>
+            </svg>
+            <div>
+              <div class="chef-item-title">Erklärt verständlich</div>
+              <div class="body chef-item-body">Was wir machen, warum, und was es kostet — ohne Fachjargon und ohne Drucktaktik.</div>
+            </div>
+          </li>
+          <li class="chef-item" style="border-bottom:1px solid rgba(250,249,246,0.1);padding-bottom:18px">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex-shrink:0;margin-top:4px">
+              <path d="M3 8.5l3 3 7-7.5" stroke="#FFB800" stroke-width="1.8" fill="none" stroke-linecap="square"/>
+            </svg>
+            <div>
+              <div class="chef-item-title">Kommt wieder</div>
+              <div class="body chef-item-body">Viele Kunden bleiben seit Jahren — weil sie wissen, wer vor der Tür steht.</div>
+            </div>
+          </li>
+        </ul>
+
+        <blockquote class="chef-quote">
+          „Ich rechne nach Aufwand ab. Was wir gebraucht haben, kommt auf die Rechnung — und nur das."
+          <footer class="mono chef-quote-footer">— Thomas Fellmann, Inhaber</footer>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .chef-section {
+    background: var(--ink);
+    color: var(--bg);
+    border-top: 0;
+  }
+
+  .chef-meta { color: rgba(250,249,246,0.45); }
+  .chef-meta::before { background: rgba(250,249,246,0.45); }
+
+  .chef-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(40px, 6vw, 96px);
+    align-items: center;
+  }
+
+  .chef-photo {
+    aspect-ratio: 4 / 5;
+    background: #1c1b16;
+    background-image: repeating-linear-gradient(135deg,
+      transparent 0, transparent 14px,
+      rgba(255,255,255,0.025) 14px, rgba(255,255,255,0.025) 15px);
+    border-color: rgba(255,255,255,0.08);
+    border-radius: 4px;
+  }
+  .chef-ph-label {
+    background: var(--ink);
+    border-color: rgba(255,255,255,0.15);
+    color: rgba(250,249,246,0.7);
+  }
+
+  .chef-headline { color: var(--bg); margin-bottom: 28px; }
+  .chef-name { color: var(--accent); }
+  .chef-lede { color: rgba(250,249,246,0.78); margin-bottom: 36px; }
+
+  .chef-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 36px;
+    display: grid;
+    gap: 18px;
+    max-width: 560px;
+  }
+  .chef-item {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    gap: 16px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(250,249,246,0.1);
+  }
+  .chef-item-title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 19px;
+    letter-spacing: -0.01em;
+    margin-bottom: 2px;
+    color: var(--bg);
+  }
+  .chef-item-body { color: rgba(250,249,246,0.66); }
+
+  .chef-quote {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(20px, 1.7vw, 26px);
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    color: rgba(250,249,246,0.92);
+    border-left: 2px solid var(--accent);
+    padding-left: 20px;
+    max-width: 620px;
+  }
+  .chef-quote-footer {
+    font-size: 11.5px;
+    color: var(--accent);
+    margin-top: 14px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @media (max-width: 880px) {
+    .chef-grid { grid-template-columns: 1fr; }
+  }
+</style>

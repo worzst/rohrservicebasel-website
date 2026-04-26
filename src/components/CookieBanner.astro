@@ -1,0 +1,107 @@
+---
+---
+<div id="cookieBanner" class="banner" style="display:none" role="dialog" aria-label="Cookie-Einstellungen">
+  <p class="text">
+    Wir nutzen Cookies und Analysetechnologien zur Verbesserung unserer Website.
+    <a href="/datenschutz">Mehr erfahren</a>
+  </p>
+  <div class="actions">
+    <button id="cookieDecline" class="btn-decline">Ablehnen</button>
+    <button id="cookieAccept" class="btn-accept">Akzeptieren</button>
+  </div>
+</div>
+
+<style>
+  .banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 200;
+    background: var(--bg2);
+    border-top: 1px solid var(--border);
+    padding: 16px var(--gutter);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+  }
+
+  .text {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text3);
+    line-height: 1.5;
+  }
+  .text a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+  .text a:hover { color: var(--text3); }
+
+  .actions { display: flex; gap: 10px; flex-shrink: 0; }
+
+  .btn-decline {
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 500;
+    background: transparent;
+    color: var(--text3);
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+    font-family: inherit;
+  }
+  .btn-decline:hover { border-color: var(--navy); color: var(--navy); }
+
+  .btn-accept {
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--navy);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.15s;
+    font-family: inherit;
+  }
+  .btn-accept:hover { background: var(--navy-d); }
+</style>
+
+<script>
+  const CONSENT_KEY = 'rsb_consent';
+  const banner = document.getElementById('cookieBanner') as HTMLElement;
+
+  function updateConsent(granted: boolean) {
+    const val = granted ? 'granted' : 'denied';
+    if (typeof gtag !== 'undefined') {
+      gtag('consent', 'update', {
+        ad_storage: val,
+        ad_user_data: val,
+        ad_personalization: val,
+        analytics_storage: val,
+      });
+    }
+  }
+
+  const stored = localStorage.getItem(CONSENT_KEY);
+
+  if (stored === 'granted') {
+    updateConsent(true);
+  } else if (!stored) {
+    banner.style.display = 'flex';
+  }
+
+  document.getElementById('cookieAccept')!.addEventListener('click', () => {
+    localStorage.setItem(CONSENT_KEY, 'granted');
+    updateConsent(true);
+    banner.style.display = 'none';
+  });
+
+  document.getElementById('cookieDecline')!.addEventListener('click', () => {
+    localStorage.setItem(CONSENT_KEY, 'denied');
+    updateConsent(false);
+    banner.style.display = 'none';
+  });
+</script>

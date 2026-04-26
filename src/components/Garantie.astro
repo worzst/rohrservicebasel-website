@@ -1,0 +1,66 @@
+---
+// Garantie section — two promises
+---
+<section class="section" style="background:var(--bg-warm)">
+  <div class="shell">
+    <div class="gar-grid">
+      <div>
+        <div class="section-meta" style="margin-bottom:0"><span>08</span><span>Garantie</span></div>
+      </div>
+      <div>
+        <h2 class="h-1" style="margin-bottom:28px;max-width:18ch">
+          Zwei Versprechen,<br/>die wir auch halten.
+        </h2>
+        <div class="gar-cols">
+          <div class="promise">
+            <div class="mono promise-label">Versprechen 01</div>
+            <h3 class="h-2 promise-title">Keine Arbeit ohne Preisabsprache.</h3>
+            <p class="body promise-body">
+              Bevor wir ansetzen, kennen Sie die Preisspanne. Mehrkosten besprechen wir vorher.
+            </p>
+          </div>
+          <div class="promise">
+            <div class="mono promise-label">Versprechen 02</div>
+            <h3 class="h-2 promise-title">Kein Erfolg, kein Aufwand.</h3>
+            <p class="body promise-body">
+              Können wir Ihr Problem nicht lösen, zahlen Sie nur die vereinbarte Anfahrtspauschale.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .gar-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: clamp(32px, 5vw, 80px);
+    align-items: start;
+  }
+
+  .gar-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 16px;
+  }
+
+  .promise {
+    padding: 24px 0;
+    border-top: 2px solid var(--ink);
+  }
+  .promise-label {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--ink-4);
+    margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  .promise-title { font-size: 24px; margin-bottom: 10px; }
+  .promise-body { color: var(--ink-3); }
+
+  @media (max-width: 880px) { .gar-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .gar-cols { grid-template-columns: 1fr; } }
+</style>

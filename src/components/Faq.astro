@@ -1,0 +1,113 @@
+---
+// Über Thomas — about section
+---
+<section class="section section-alt" id="ueber">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-ph" aria-hidden="true">
+        <div>
+          <strong>Foto: Thomas Fellmann</strong>
+          Inhaber, in Arbeitskleidung,<br/>
+          freundlich &amp; sympathisch
+        </div>
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow">Über mich</span>
+        <h2>Willkommen beim Ablaufprofi Fellmann</h2>
+        <p>
+          Ich bin Thomas Fellmann - Inhaber, Handwerker und der einzige Ansprechpartner, mit dem Sie es bei mir zu tun haben. Gegründet 2012, bin ich als Ablaufprofi Fellmann im Raum Basel bekannt.
+        </p>
+        <p>
+          Mit 16 Jahren Berufserfahrung und über 1000 Einsätzen in der Region weiss ich: Das Wichtigste ist nicht das Werkzeug, sondern ehrliche Kommunikation und eine Arbeit, die nachhaltig hält.
+        </p>
+        <ul class="check-list">
+          <li>Direkte Kommunikation: Sie sprechen mit mir, nicht mit einem Callcenter</li>
+          <li>Klare Preisspanne bevor ich anfange</li>
+          <li>Abrechnung nach effektivem Aufwand - nicht pauschal überteuert</li>
+          <li>Saubere Arbeit, Ihre Wohnung wird so hinterlassen wie vorgefunden</li>
+          <li>Tipps zur Vorbeugung, ohne Ihnen unnötige Zusatzleistungen zu verkaufen</li>
+        </ul>
+        <blockquote class="quote-block">
+          „Ich rechne nach Aufwand ab. Was wir gebraucht haben, kommt auf die Rechnung - und nur das."
+          <cite>— Thomas Fellmann, Inhaber</cite>
+        </blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(32px, 5vw, 64px);
+    align-items: center;
+  }
+
+  .about-ph {
+    aspect-ratio: 3 / 4;
+    background: var(--bg3);
+    border: 2px dashed var(--border);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text3);
+    font-size: 13.5px;
+    padding: 20px;
+    line-height: 1.6;
+  }
+  .about-ph strong { display: block; color: var(--text2); margin-bottom: 4px; }
+
+  .about-text h2 { margin-bottom: 20px; }
+  .about-text p { font-size: 17px; color: var(--text2); margin-bottom: 16px; line-height: 1.65; }
+
+  .check-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+  }
+  .check-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 16px;
+    color: var(--text2);
+  }
+  .check-list li::before {
+    content: "✓";
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+  .quote-block {
+    margin-top: 28px;
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    background: #fff;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-style: italic;
+    color: var(--text2);
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .quote-block cite {
+    display: block;
+    margin-top: 8px;
+    font-style: normal;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text3);
+  }
+
+  @media (max-width: 800px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-ph { aspect-ratio: 16 / 9; }
+  }
+</style>

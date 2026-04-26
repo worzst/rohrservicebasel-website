@@ -1,0 +1,78 @@
+---
+// Leistungen — 8 service cards
+---
+<section class="section section-alt" id="leistungen">
+  <div class="wrap">
+    <span class="eyebrow">Leistungen</span>
+    <h2 style="margin-bottom: 32px;">Was wir für Sie erledigen</h2>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-tag">Häufigster Einsatz</div>
+        <h3>Rohrreinigung</h3>
+        <p>WC, Küche, Bad, Waschküche - elektromechanisch oder mit Hochdruck, schonend und gründlich.</p>
+      </div>
+      <div class="service-card">
+        <h3>Abflussreinigung</h3>
+        <p>Gründliche Reinigung in Küche, Bad, WC und Keller - auch bei hartnäckigen Ablagerungen.</p>
+      </div>
+      <div class="service-card">
+        <h3>Kanalreinigung</h3>
+        <p>Hauptleitungen, Aussenkanäle, Schächte - professionell gespült und gesäubert.</p>
+      </div>
+      <div class="service-card">
+        <h3>Kanal-TV-Inspektion</h3>
+        <p>Kamerauntersuchung zur exakten Diagnose: Risse, Wurzeln, Versätze - Sie sehen das Bild live mit.</p>
+      </div>
+      <div class="service-card">
+        <h3>Rohr- &amp; Leckortung</h3>
+        <p>Präzise Ortung von Leitungsverläufen und Schäden ohne unnötige Zerstörung.</p>
+      </div>
+      <div class="service-card">
+        <h3>Dichtheitsprüfung</h3>
+        <p>Zuverlässige Überprüfung Ihrer Leitungen auf Dichtheit und Funktion.</p>
+      </div>
+      <div class="service-card">
+        <h3>Vorbeugende Wartung</h3>
+        <p>Regelmässiger Service für Liegenschaften und Gewerbe, günstiger als jeder Notfall.</p>
+      </div>
+      <div class="service-card">
+        <h3>Beratung &amp; Analyse</h3>
+        <p>Persönliche Problemanalyse direkt vor Ort - ohne Fachjargon, ohne Drucktaktik.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px;
+  }
+
+  .service-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    box-shadow: var(--shadow);
+  }
+
+  .service-card h3 { font-size: 18px; margin-bottom: 8px; color: var(--navy); }
+  .service-card p  { font-size: 15px; color: var(--text3); line-height: 1.5; }
+
+  .service-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    background: var(--accent);
+    color: #1a1a1a;
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-bottom: 10px;
+  }
+</style>

@@ -1,0 +1,266 @@
+---
+import { PHONE, PHONE_HREF, EMAIL } from '../config';
+---
+<section class="section section-dark" id="kontakt">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="eyebrow">Kontakt</span>
+        <h2>Kein Notfall,<br/>aber ein Problem?</h2>
+        <p>Rufen Sie direkt an oder hinterlassen Sie Ihre Nummer, Thomas meldet sich persönlich zurück.</p>
+
+        <a href={PHONE_HREF} class="big-phone">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M5.5 4h4.5l2 5.5-3 2c1.5 3.3 3.8 5.6 7.1 7.1l2-3L23.5 18V22.5A2 2 0 0 1 21.5 24.5 19 19 0 0 1 3.5 6.5a2 2 0 0 1 2-2Z"
+              stroke="#e8a020" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+          </svg>
+          {PHONE}
+        </a>
+
+        <div class="contact-detail">
+          <span>Mo–Fr 07:00–18:00 · Sa 08:00–17:00</span>
+          <span>24h Notdienst verfügbar</span>
+        </div>
+
+        <div class="contact-locations">
+          <div class="locations-label">Standorte</div>
+          <p>
+            Kieshübelweg 1, 4130 Rheinfelden<br/>
+            Farnsburgerstrasse 8, 4132 Muttenz
+          </p>
+        </div>
+      </div>
+
+      <div>
+        <div class="contact-form-box" id="form-container">
+          <h3>Rückruf anfordern</h3>
+          <form id="kontakt-form">
+            <input class="hp" type="text" name="_hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Name *</label>
+                <input id="f-name" type="text" name="name" placeholder="Vor- und Nachname" required />
+              </div>
+              <div class="form-group">
+                <label for="f-plz">PLZ</label>
+                <input id="f-plz" type="text" name="plz" placeholder="4051" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="f-tel">Telefonnummer *</label>
+              <input id="f-tel" type="tel" name="tel" placeholder="+41 …" required />
+            </div>
+
+            <div class="form-group">
+              <label for="f-problem">Problem</label>
+              <select id="f-problem" name="problem">
+                <option>WC verstopft</option>
+                <option>Küche / Abfluss</option>
+                <option>Bad / Dusche</option>
+                <option>Keller / Waschküche</option>
+                <option>Aussenkanal</option>
+                <option>Anderes</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="f-text">Kurze Beschreibung <span class="label-opt">(optional)</span></label>
+              <textarea id="f-text" name="text" rows="3" placeholder="z.B. Küchenabfluss läuft seit gestern nicht mehr ab"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-navy submit-btn" id="form-submit">
+              Rückruf anfordern →
+            </button>
+            <p class="form-hint">Bei akuten Notfällen bitte direkt anrufen.</p>
+            <p id="form-error" class="form-error" style="display:none">
+              Etwas ist schiefgelaufen. Bitte direkt anrufen: <a href={PHONE_HREF}>{PHONE}</a>
+            </p>
+          </form>
+        </div>
+
+        <div id="form-success" class="contact-form-box form-success" style="display:none">
+          <div class="check-big">✓</div>
+          <h3>Anfrage erhalten</h3>
+          <p>Thomas meldet sich persönlich bei Ihnen zurück — in der Regel innerhalb von 2 Stunden während Geschäftszeiten.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: clamp(32px, 5vw, 64px);
+    align-items: start;
+  }
+
+  .contact-info h2 { margin-bottom: 16px; }
+  .contact-info p { color: rgba(255,255,255,0.82); margin-bottom: 20px; font-size: 16px; line-height: 1.6; }
+
+  .big-phone {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    color: var(--accent);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    letter-spacing: 0.01em;
+    line-height: 1;
+  }
+
+  .contact-detail {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 28px;
+  }
+
+  .contact-locations {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+  }
+  .locations-label {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .contact-locations p {
+    color: rgba(255,255,255,0.75);
+    font-size: 14.5px;
+    line-height: 1.7;
+    margin-bottom: 0;
+  }
+
+  .contact-form-box {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: clamp(22px, 3vw, 36px);
+    box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  }
+  .contact-form-box h3 {
+    font-size: 20px;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .form-group label {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text2);
+    letter-spacing: 0.02em;
+  }
+  .label-opt { font-weight: 400; color: var(--text3); }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 11px 14px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 15.5px;
+    color: var(--text);
+    background: #fff;
+    transition: border-color 0.15s;
+    outline: none;
+    width: 100%;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37,99,168,0.1);
+  }
+  .form-group textarea { resize: vertical; }
+
+  .submit-btn { width: 100%; justify-content: center; }
+
+  .form-hint { font-size: 13px; color: var(--text3); margin-top: 10px; text-align: center; }
+
+  .form-error { font-size: 13px; color: #c00; margin-top: 8px; text-align: center; }
+  .form-error a { color: #c00; text-decoration: underline; }
+
+  .form-success {
+    text-align: center;
+    padding: 32px;
+  }
+  .check-big {
+    width: 56px; height: 56px;
+    background: var(--bg3);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    margin: 0 auto 16px;
+    color: var(--navy);
+    font-weight: 700;
+  }
+  .form-success h3 { color: var(--navy); margin-bottom: 8px; }
+  .form-success p { color: var(--text3); font-size: 15px; }
+
+  .hp { position: absolute; left: -9999px; opacity: 0; pointer-events: none; }
+
+  @media (max-width: 800px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+  }
+</style>
+
+<script>
+  const form      = document.getElementById('kontakt-form') as HTMLFormElement;
+  const container = document.getElementById('form-container') as HTMLElement;
+  const success   = document.getElementById('form-success') as HTMLElement;
+  const errorEl   = document.getElementById('form-error') as HTMLElement;
+  const submitBtn = document.getElementById('form-submit') as HTMLButtonElement;
+
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Wird gesendet…';
+    errorEl.style.display = 'none';
+
+    const data = Object.fromEntries(new FormData(form).entries());
+
+    try {
+      const res = await fetch('/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+
+      if (res.ok) {
+        container.style.display = 'none';
+        success.style.display = 'block';
+        window.dataLayer?.push({ event: 'form_submit_success' });
+      } else {
+        throw new Error('server');
+      }
+    } catch {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Rückruf anfordern →';
+      errorEl.style.display = 'block';
+    }
+  });
+</script>
