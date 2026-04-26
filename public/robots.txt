@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.ictira.com/sitemap-index.xml
+Sitemap: https://www.rohrservicebasel.ch/sitemap-index.xml
