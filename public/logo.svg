@@ -1,15 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40">
-  <!-- mark -->
-  <circle cx="20" cy="20" r="20" fill="#3A2BFF"/>
-  <circle cx="20" cy="20" r="10" fill="#FF4D2E"/>
-  <!-- wordmark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 44">
+  <!-- ── Logo mark (40×40, offset 2,2) ── -->
+  <!-- Amber rounded square -->
+  <rect x="2" y="2" width="40" height="40" rx="8" fill="#e8a020"/>
+  <!-- Pipe entry cap (original 32×32 coords × 1.25 + offset 2) -->
+  <circle cx="9.5" cy="17" r="3" fill="#1d3461"/>
+  <!-- Offset pipe scaled 1.25× -->
+  <path d="M9.5 17 h11.25 q3.75 0 3.75 3.75 v3.75 q0 3.75 3.75 3.75 h7.5"
+        stroke="#1d3461" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Pipe exit cap -->
+  <circle cx="35.75" cy="28.25" r="3" fill="#1d3461"/>
+
+  <!-- ── Wordmark ── -->
   <text
-    x="50"
-    y="28"
-    font-family="'Inter Tight', system-ui, sans-serif"
-    font-weight="800"
-    font-size="27"
-    letter-spacing="-1.1"
-    fill="#0E0F12"
-  >ictira</text>
+    x="52" y="24"
+    font-family="'Source Serif 4', Georgia, serif"
+    font-size="16" font-weight="700"
+    fill="#1d3461"
+    letter-spacing="-0.2"
+  >Rohrservice Basel</text>
+  <text
+    x="52" y="38"
+    font-family="'Source Sans 3', Arial, sans-serif"
+    font-size="11.5" font-weight="400"
+    fill="#666666"
+    letter-spacing="0.02em"
+  >Inh. Thomas Fellmann</text>
 </svg>

@@ -4,12 +4,7 @@ import { PHONE, PHONE_HREF } from '../config';
 <nav class="nav">
   <div class="wrap nav-inner">
     <a href="#top" class="nav-logo">
-      <div class="nav-logo-mark" aria-hidden="true">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-          <path d="M4 8h8a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2h4" stroke="#1d3461" stroke-width="2.4" stroke-linecap="round" fill="none"/>
-          <circle cx="4" cy="8" r="1.8" fill="#1d3461"/>
-        </svg>
-      </div>
+      <img src="/logo-mark.svg" width="40" height="40" alt="" aria-hidden="true" class="nav-logo-mark" />
       <div class="nav-logo-text">
         <strong>Rohrservice Basel</strong>
         <span>Ablaufprofi Fellmann</span>
@@ -65,12 +60,9 @@ import { PHONE, PHONE_HREF } from '../config';
   .nav-logo-mark {
     width: 40px;
     height: 40px;
-    background: var(--accent);
-    border-radius: 5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    border-radius: 8px;
     flex-shrink: 0;
+    display: block;
   }
 
   .nav-logo-text strong {
