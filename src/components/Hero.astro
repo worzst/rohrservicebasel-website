@@ -141,13 +141,11 @@ import { PHONE, PHONE_HREF } from '../config';
   .hero-photo {
     width: 100%;
     display: block;
-    /* mix-blend-mode: multiply makes the white background transparent
-       against the navy gradient — Thomas and pipes stay solid */
-    mix-blend-mode: multiply;
     object-fit: contain;
     object-position: center bottom;
-    /* Generous max-height so the image doesn't dwarf the content column */
     max-height: clamp(340px, 55vw, 560px);
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
   }
 
   .hero-badge-float {
@@ -173,6 +171,6 @@ import { PHONE, PHONE_HREF } from '../config';
 
   @media (max-width: 800px) {
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-image-side { display: none; }
+    .hero-photo { max-height: 320px; }
   }
 </style>
